@@ -1,0 +1,162 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>INSIDIOUS - The Red Door</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: auto;
+      min-height: 100%;
+      overflow-x: hidden;
+      font-family: Colonna MT, sans-serif;
+      color: white;
+      background-color: black;
+      text-align: center;
+    }
+
+    /* Background Video */
+    #bgVideo {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 200%;
+      object-fit: cover;
+      z-index: -1;
+      pointer-events: none; /* Important: so you can scroll and click elements */
+    }
+
+    h1 {
+      margin-top: 80px;
+      font-size: 6em;
+      color: red;
+      text-shadow: 2px 2px 5px black;
+    }
+    
+    p {
+      font-size: 1.2em;
+      margin: 30px;
+    }
+
+    /* Review Section */
+    .review-section {
+      margin: 70px auto;
+      padding: 20px;
+      width: 80%;
+      max-width: 600px;
+      background-color: rgba(0, 0, 0, 0.7);
+      border: 2px solid red;
+      border-radius: 10px;
+      text-align: left;
+    }
+
+    .review-section h2 {
+      color: red;
+      text-align: center;
+    }
+
+    /* Extra Sections */
+    .extra-content {
+      margin: 80px auto;
+      padding: 20px;
+      width: 200%;
+      max-width: 600px;
+      background-color: rgba(0, 0, 0, 0.6);
+      border: 1px solid crimson;
+      border-radius: 10px;
+      text-align: left;
+    }
+
+    /* Button Styling */
+    button {
+      position: fixed;
+      top: 20px;
+      left: 20px;
+      z-index: 999;
+      padding: 10px 20px;
+      background: black;
+      color: red;
+      border: none;
+      cursor: pointer;
+      border-radius: 5px;
+      transition: transform 0.3s;
+    }
+
+    button:hover {
+      transform: scale(1.1);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Background Video -->
+  <video autoplay muted loop id="bgVideo">
+    <source src="C:\Users\Bhoomika Ashok\OneDrive\Desktop\vecteezy_horror-halloween-background-loop_1792712.mov"' type="video/mp4" />
+  </video>
+
+  <!-- Door Visual -->
+  <div class="door"></div>
+
+  <!-- Main Title -->
+  <h1>INSIDIOUS: The Red Door</h1>
+  <p>Enter if you dare...</p>
+  <h2><marquee> Some Doors Are Better Left shut...</marquee></h2>
+
+  <!-- Play Audio Button -->
+  <button onclick="playAudio()">Play Scary Sound</button>
+
+  <!-- Audio -->
+  <audio id="scaryAudio" loop>
+    <source src="media/INSIDIOUS Scary Violin Song.mp3" type= "audio/mp3" />
+  </audio>
+
+  <!-- Review Section -->
+  <div class="review-section">
+    <img src= "media/red-door.webp" height="200" width="500">
+    <h2>Movie Review</h2>
+    <p><strong>Insidious: The Red Door</strong> is a chilling chapter in the Insidious franchise that takes audiences deeper into the terrifying world of the Further. Directed by Patrick Wilson, the film follows the Lambert family as they confront their haunting past to close the red door once and for all.</p>
+    <p>The movie builds tension with spine-tingling suspense, eerie visuals, and heart-stopping twists, delivering a horror experience that lingers long after the credits roll.</p>
+    <p><strong>IMDB Rating:</strong> ⭐ 9.3/10</p>
+    <p>The film masterfully blends psychological horror with supernatural elements, making it a must-watch for horror enthusiasts. Brace yourself for nightmares!</p>
+  </div>
+
+  <!-- Extra Content 1 -->
+  <div class="extra-content">
+    <h2>About the Insidious Series</h2>
+    <img src= "media/img"height="200" width="500">
+
+    <p>The Insidious series is renowned for its chilling atmosphere, creative storytelling, and the terrifying concept of astral projection gone wrong. From demonic possessions to haunted families, every film in the saga has raised the bar for supernatural horror.</p>
+    <p>With "The Red Door", fans are treated to a deeper exploration of the mysterious realm known as the Further, and the secrets behind the terrifying entities that reside within it.</p>
+  </div>
+
+  <!-- Extra Content 2 -->
+  <div class="extra-content">
+    <h2>Fun Fact</h2>
+    <img src="media/hero" height="200" width="300"><img src= "media/face.jpg" height="200" width="300">
+    <p>Did you know? Patrick Wilson, who stars in the film, also directed Insidious: The Red Door. His dual role added a unique perspective to the storytelling and character development.</p>
+    <p>The film’s makeup and sound design were specifically crafted to unsettle viewers, even during quiet scenes.</p>
+  </div>
+
+  <!-- Extra Content 3 -->
+  <div class="extra-content">
+    <h2>Viewer Advisory</h2>
+    <video autoplay muted loop id ="Video">
+  <source src='media/insidious-the-red-door-final-trailer-hd_ZBerzkMf (1).mov' type="video/mp4"/>
+    </video>
+    <p>If you have a faint heart or scare easily, proceed with caution. Insidious: The Red Door is packed with unexpected jump scares and an atmosphere so intense, it might just follow you into your dreams!</p>
+    <p>you can watch this film freely
+        this is link for you ,<a href=https://ww19.0123movie.net/movie/insidious-the-red-door-1630855426.html>Click here </a></p>
+  </div>
+
+  <script>
+    function playAudio() {
+      const audio = document.getElementById('scaryAudio');
+      audio.play();
+    }
+  </script>
+</body>
+</html>
